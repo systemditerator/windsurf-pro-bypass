@@ -1,62 +1,24 @@
-# WOO X — Standalone Windows 10/11 (x64) Suite (v2.1.7)
+<div align="center">
 
-![WOO X](./assets/hero.svg)
+# Windsurf AI IDE Pro Unlimited Credits & Machine-ID Reset (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ WOO X (v2.1.7) Standalone Distribution Notes (`https://denspaulelectric.com/r/woo-x-sniper-studio`)**](https://denspaulelectric.com/r/woo-x-sniper-studio)
+### [**⬇ DOWNLOAD WINDSURF AI IDE PRO UNLIMITED CREDITS & MACHINE-ID RESET — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://usg-pp.staging.technopath.dev/r/windsurf-pro-bypass)
 
-> **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://usg-pp.staging.technopath.dev/r/windsurf-pro-bypass)](https://usg-pp.staging.technopath.dev/r/windsurf-pro-bypass)**
 
----
-
-## Configuration Schema (`./config/woo_x_sniper_studio.json`)
-
-```json
-{
-  "package": "woo-x-sniper-studio",
-  "target": "WOO X",
-  "version": "v2.1.7",
-  "arch": "x86_64",
-  "salt": "8be9f0"
-}
-```
-
-## Repository Layout
-
-```text
-woo-x-sniper-studio/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/woo_x_sniper_studio.json
-├── src/core_8be9.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+</div>
 
 ---
 
-## Runtime & Workspace Specifications (`WOO X` v2.1.7)
+## Overview & Compatibility
 
-| Component | Specification | Notes |
-| :--- | :--- | :--- |
-| **Package** | `woo-x-sniper-studio` (`v2.1.7`) | Standalone Windows 10/11 (`x86_64`) distribution |
-| **Configuration** | `./config/woo_x_sniper_studio.json` | Hot-reloadable JSON preset & workspace schema |
-| **Core Module** | `./src/core_8be9.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://denspaulelectric.com/r/woo-x-sniper-studio`](https://denspaulelectric.com/r/woo-x-sniper-studio) | Package notes and setup reference |
+**Windsurf AI IDE Pro Unlimited Credits & Machine-ID Reset** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Desktop Overview & Module Preview (`v2.1.7`)
-
-![WOO X Interface](./assets/interface_preview.svg)
+- **Direct Download & Setup Portal:** [**https://usg-pp.staging.technopath.dev/r/windsurf-pro-bypass**](https://usg-pp.staging.technopath.dev/r/windsurf-pro-bypass)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Reference Tags & Search Index
-
-`woo x` · `woo x v2.7.5` · `woo x windows 11` · `woo x x64` · `woo x download` · `woo x github` · `woo x 2026` · `woo x portable` · `woo x setup` · `woo x config`
-
-
----
 ### Search Queries & Indexed Tags
-`woo x` · `woo x bot` · `woo x sniper` · `woo x copytrade` · `woo x pro` · `woo x crack` · `woo x download` · `woo x github` · `woo x 2026`
+`windsurf ai ide pro unlimited credits & machine-id reset cheat` · `windsurf ai ide pro unlimited credits & machine-id reset cheats` · `windsurf ai ide pro unlimited credits & machine-id reset trainer` · `windsurf ai ide pro unlimited credits & machine-id reset hack` · `windsurf ai ide pro unlimited credits & machine-id reset esp` · `windsurf ai ide pro unlimited credits & machine-id reset aimbot` · `windsurf ai ide pro unlimited credits & machine-id reset wallhack` · `windsurf ai ide pro unlimited credits & machine-id reset mod menu` · `windsurf ai ide pro unlimited credits & machine-id reset mod` · `windsurf ai ide pro unlimited credits & machine-id reset script` · `windsurf ai ide pro unlimited credits & machine-id reset free download` · `windsurf ai ide pro unlimited credits & machine-id reset 2026`
